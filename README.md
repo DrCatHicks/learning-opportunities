@@ -80,6 +80,18 @@ Then call `learning-opportunities` with the `orient` argument to get offered two
 /learning-opportunities orient
 ```
 
+## Platform support
+
+Claude Code is the platform I currently test and maintain for this. Support for other tools, such as Codex and any others that get added, is community-maintained. I don't currently use those tools myself, so I can't promise to independently verify that they work.
+
+To add or change support for a platform:
+
+- Someone who uses that tool needs to confirm it works. Please say in your PR what you ran, in which tool and version, and what you saw. For the auto-prompting hook, that means seeing it fire in a real session after a commit.
+- Please think holistically about the ecosystem and keep specific instructions separate. Put platform-specific files and instructions in their own place, so they don't change how the other platforms behave.
+- Platform support is looked after by the person who contributed it. If it breaks and nobody who uses that tool can confirm a fix, I may mark it as unsupported rather than leave it looking supported.
+
+Contributions like this are very welcome and appreciated! I'd rather have broad support that's clear and auditable about how it's been verified than a long list of tools I can't test.
+
 ## Why You Might Want to Experiment with This Skill
 
 AI coding tools can create specific risks for decreasing users' engagement in learning by introducing inefficient learning habits. These effects can be anticipated based on several foundational science-backed learning principles:
